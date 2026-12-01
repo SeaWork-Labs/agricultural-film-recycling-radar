@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农膜回收利用招投标商机雷达"
+display_name_en: "Agricultural Film Recycling Radar"
+short_description: "废旧地膜棚膜回收利用招中标快查，核验回收对象、再生工艺、产能环保、设备运营和金额口径"
+description: "查询废旧地膜、棚膜等农膜回收利用的项目与服务招中标线索；覆盖回收网点与清运、去杂分拣、清洗破碎、造粒再生与材料化利用，以及残膜回收机、清洗造粒设备的采购安装与运营服务；默认全国近30天第1页，核验回收对象、工艺路线、处理能力、再生产品去向、环保安全、工程设备、运营验收和金额口径，排除新膜农膜采购、秸秆粪污尾菜等其他农业废弃物及生活垃圾工业固废；分析默认近6个月并披露样本边界，不把关键词命中当确定商机。"
+default_prompt: "使用 $agricultural-film-recycling-radar 查询农膜回收利用招投标商机，默认全国近30天第1页，并按需核验回收对象、再生工艺路线、工程设备、环保绩效和金额口径。"
+examples_zh:
+- "查全国近30天废旧地膜、棚膜回收利用和残膜回收服务项目，先展示第1页并按回收清运、再生加工、设备采购分类。"
+- "核验我提供的农膜回收项目公告，整理回收对象、去杂清洗破碎造粒路线、处理能力、再生产品去向、环保安全和验收口径。"
+- "分析近6个月农膜回收利用招中标情况，区分回收服务、再生加工、设备采购与工程建设，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find nationwide spent mulch and greenhouse film recycling and residual-film collection service projects from the past 30 days, starting with page one and grouping collection, recycling and equipment."
+- "Check my agricultural film recycling notice for recovered material, sorting-washing-shredding-pelletizing route, capacity, recycled-product outlets, environmental controls and acceptance basis."
+- "Analyze six months of agricultural film recycling tenders, separating services, recycling, equipment and construction while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "农膜回收利用招投标商机雷达"
+  short_description: "废旧地膜棚膜回收利用招中标快查，核验回收对象、再生工艺、产能环保、设备运营和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-film-recycling-radar 查询农膜回收利用招投标商机，默认全国近30天第1页，并按需核验回收对象、再生工艺路线、工程设备、环保绩效和金额口径。"
